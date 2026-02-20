@@ -163,6 +163,7 @@ export default function ArtTable() {
         dataKey="id"
         selection={currentPageSelection}
         onSelectionChange={onSelectionChange}
+        selectionMode="multiple"
         paginator={false}
       >
         <Column
